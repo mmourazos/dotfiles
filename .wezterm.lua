@@ -1,16 +1,16 @@
 -- Pull in the wezterm API
-local wezterm = require 'wezterm'
+local wezterm = require("wezterm")
 
 -- This will hold the configuration.
 local config = wezterm.config_builder()
 
-config.default_prog = { 'C:/Users/mourazos/scoop/shims/pwsh.exe' }
+config.default_prog = { "C:/Users/mourazos/scoop/shims/pwsh.exe" }
 
 config.prefer_egl = true
 
-config.color_scheme = 'Tokyo Night'
+config.color_scheme = "Tokyo Night"
 
-config.font = wezterm.font('FantasqueSansM Nerd Font')
+config.font = wezterm.font("FantasqueSansM Nerd Font")
 
 config.font_size = 16
 
@@ -24,5 +24,9 @@ wezterm.on("gui-attached", function(domain)
 		end
 	end
 end)
+
+-- Translucency
+
+-- config.window_background_opacity = 0.85
 
 return config
