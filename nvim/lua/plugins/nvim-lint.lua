@@ -5,7 +5,7 @@ return {
     linters = {
       ["markdownlint-cli2"] = {
         -- Windows
-        args = { "--config", os.getenv("USERPROFILE") .. "\\.markdownlint-cli2.yaml", "--" },
+        prepend_args = { "--config", os.getenv("USERPROFILE") .. "\\.markdownlint-cli2.yaml", "--" },
       },
     },
   },
